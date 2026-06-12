@@ -1,0 +1,336 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sulta\\source\\repos\\vetAPP\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C1F92B0B-2AE5-425D-3633-2555C614AB0C}|vetAPP.csproj|c:\\users\\sulta\\source\\repos\\vetapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1F92B0B-2AE5-425D-3633-2555C614AB0C}|vetAPP.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1F92B0B-2AE5-425D-3633-2555C614AB0C}|vetAPP.csproj|c:\\users\\sulta\\source\\repos\\vetapp\\controllers\\appointmentscontroller .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1F92B0B-2AE5-425D-3633-2555C614AB0C}|vetAPP.csproj|solutionrelative:controllers\\appointmentscontroller .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1F92B0B-2AE5-425D-3633-2555C614AB0C}|vetAPP.csproj|c:\\users\\sulta\\source\\repos\\vetapp\\models\\appointmentstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1F92B0B-2AE5-425D-3633-2555C614AB0C}|vetAPP.csproj|solutionrelative:models\\appointmentstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1F92B0B-2AE5-425D-3633-2555C614AB0C}|vetAPP.csproj|c:\\users\\sulta\\source\\repos\\vetapp\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1F92B0B-2AE5-425D-3633-2555C614AB0C}|vetAPP.csproj|solutionrelative:data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1F92B0B-2AE5-425D-3633-2555C614AB0C}|vetAPP.csproj|c:\\users\\sulta\\source\\repos\\vetapp\\models\\appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1F92B0B-2AE5-425D-3633-2555C614AB0C}|vetAPP.csproj|solutionrelative:models\\appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1F92B0B-2AE5-425D-3633-2555C614AB0C}|vetAPP.csproj|c:\\users\\sulta\\source\\repos\\vetapp\\models\\animal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1F92B0B-2AE5-425D-3633-2555C614AB0C}|vetAPP.csproj|solutionrelative:models\\animal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1F92B0B-2AE5-425D-3633-2555C614AB0C}|vetAPP.csproj|c:\\users\\sulta\\source\\repos\\vetapp\\models\\veterinarian.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1F92B0B-2AE5-425D-3633-2555C614AB0C}|vetAPP.csproj|solutionrelative:models\\veterinarian.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1F92B0B-2AE5-425D-3633-2555C614AB0C}|vetAPP.csproj|c:\\users\\sulta\\source\\repos\\vetapp\\models\\owner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1F92B0B-2AE5-425D-3633-2555C614AB0C}|vetAPP.csproj|solutionrelative:models\\owner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1F92B0B-2AE5-425D-3633-2555C614AB0C}|vetAPP.csproj|c:\\users\\sulta\\source\\repos\\vetapp\\models\\medicalrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1F92B0B-2AE5-425D-3633-2555C614AB0C}|vetAPP.csproj|solutionrelative:models\\medicalrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1F92B0B-2AE5-425D-3633-2555C614AB0C}|vetAPP.csproj|c:\\users\\sulta\\source\\repos\\vetapp\\models\\animalfile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1F92B0B-2AE5-425D-3633-2555C614AB0C}|vetAPP.csproj|solutionrelative:models\\animalfile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1F92B0B-2AE5-425D-3633-2555C614AB0C}|vetAPP.csproj|c:\\users\\sulta\\source\\repos\\vetapp\\data\\vetdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1F92B0B-2AE5-425D-3633-2555C614AB0C}|vetAPP.csproj|solutionrelative:data\\vetdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1F92B0B-2AE5-425D-3633-2555C614AB0C}|vetAPP.csproj|c:\\users\\sulta\\source\\repos\\vetapp\\controllers\\vaccinationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1F92B0B-2AE5-425D-3633-2555C614AB0C}|vetAPP.csproj|solutionrelative:controllers\\vaccinationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1F92B0B-2AE5-425D-3633-2555C614AB0C}|vetAPP.csproj|c:\\users\\sulta\\source\\repos\\vetapp\\controllers\\testcontrollers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1F92B0B-2AE5-425D-3633-2555C614AB0C}|vetAPP.csproj|solutionrelative:controllers\\testcontrollers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1F92B0B-2AE5-425D-3633-2555C614AB0C}|vetAPP.csproj|c:\\users\\sulta\\source\\repos\\vetapp\\controllers\\animalscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1F92B0B-2AE5-425D-3633-2555C614AB0C}|vetAPP.csproj|solutionrelative:controllers\\animalscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1F92B0B-2AE5-425D-3633-2555C614AB0C}|vetAPP.csproj|c:\\users\\sulta\\source\\repos\\vetapp\\vetapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C1F92B0B-2AE5-425D-3633-2555C614AB0C}|vetAPP.csproj|solutionrelative:vetapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1F92B0B-2AE5-425D-3633-2555C614AB0C}|vetAPP.csproj|c:\\users\\sulta\\source\\repos\\vetapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C1F92B0B-2AE5-425D-3633-2555C614AB0C}|vetAPP.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1F92B0B-2AE5-425D-3633-2555C614AB0C}|vetAPP.csproj|c:\\users\\sulta\\source\\repos\\vetapp\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C1F92B0B-2AE5-425D-3633-2555C614AB0C}|vetAPP.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Veterinarian.cs",
+              "DocumentMoniker": "C:\\Users\\sulta\\source\\repos\\vetAPP\\Models\\Veterinarian.cs",
+              "RelativeDocumentMoniker": "Models\\Veterinarian.cs",
+              "ToolTip": "C:\\Users\\sulta\\source\\repos\\vetAPP\\Models\\Veterinarian.cs",
+              "RelativeToolTip": "Models\\Veterinarian.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T21:42:56.708Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Animal.cs",
+              "DocumentMoniker": "C:\\Users\\sulta\\source\\repos\\vetAPP\\Models\\Animal.cs",
+              "RelativeDocumentMoniker": "Models\\Animal.cs",
+              "ToolTip": "C:\\Users\\sulta\\source\\repos\\vetAPP\\Models\\Animal.cs",
+              "RelativeToolTip": "Models\\Animal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T21:40:24.24Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Appointment.cs",
+              "DocumentMoniker": "C:\\Users\\sulta\\source\\repos\\vetAPP\\Models\\Appointment.cs",
+              "RelativeDocumentMoniker": "Models\\Appointment.cs",
+              "ToolTip": "C:\\Users\\sulta\\source\\repos\\vetAPP\\Models\\Appointment.cs",
+              "RelativeToolTip": "Models\\Appointment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-31T17:20:32.812Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AppointmentStatus.cs",
+              "DocumentMoniker": "C:\\Users\\sulta\\source\\repos\\vetAPP\\Models\\AppointmentStatus.cs",
+              "RelativeDocumentMoniker": "Models\\AppointmentStatus.cs",
+              "ToolTip": "C:\\Users\\sulta\\source\\repos\\vetAPP\\Models\\AppointmentStatus.cs",
+              "RelativeToolTip": "Models\\AppointmentStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-31T17:21:57.4Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\sulta\\source\\repos\\vetAPP\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\sulta\\source\\repos\\vetAPP\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAADgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T09:11:55.72Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\sulta\\source\\repos\\vetAPP\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\sulta\\source\\repos\\vetAPP\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-31T18:08:53.597Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AppointmentsController .cs",
+              "DocumentMoniker": "C:\\Users\\sulta\\source\\repos\\vetAPP\\Controllers\\AppointmentsController .cs",
+              "RelativeDocumentMoniker": "Controllers\\AppointmentsController .cs",
+              "ToolTip": "C:\\Users\\sulta\\source\\repos\\vetAPP\\Controllers\\AppointmentsController .cs",
+              "RelativeToolTip": "Controllers\\AppointmentsController .cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABwAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T15:49:34.839Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MedicalRecord.cs",
+              "DocumentMoniker": "C:\\Users\\sulta\\source\\repos\\vetAPP\\Models\\MedicalRecord.cs",
+              "RelativeDocumentMoniker": "Models\\MedicalRecord.cs",
+              "ToolTip": "C:\\Users\\sulta\\source\\repos\\vetAPP\\Models\\MedicalRecord.cs",
+              "RelativeToolTip": "Models\\MedicalRecord.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-31T17:22:34.82Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AnimalFile.cs",
+              "DocumentMoniker": "C:\\Users\\sulta\\source\\repos\\vetAPP\\Models\\AnimalFile.cs",
+              "RelativeDocumentMoniker": "Models\\AnimalFile.cs",
+              "ToolTip": "C:\\Users\\sulta\\source\\repos\\vetAPP\\Models\\AnimalFile.cs",
+              "RelativeToolTip": "Models\\AnimalFile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T21:40:43.99Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Owner.cs",
+              "DocumentMoniker": "C:\\Users\\sulta\\source\\repos\\vetAPP\\Models\\Owner.cs",
+              "RelativeDocumentMoniker": "Models\\Owner.cs",
+              "ToolTip": "C:\\Users\\sulta\\source\\repos\\vetAPP\\Models\\Owner.cs",
+              "RelativeToolTip": "Models\\Owner.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T15:25:21.68Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "VaccinationsController.cs",
+              "DocumentMoniker": "C:\\Users\\sulta\\source\\repos\\vetAPP\\Controllers\\VaccinationsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\VaccinationsController.cs",
+              "ToolTip": "C:\\Users\\sulta\\source\\repos\\vetAPP\\Controllers\\VaccinationsController.cs",
+              "RelativeToolTip": "Controllers\\VaccinationsController.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAUwDYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-31T21:42:34.705Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "TestControllers.cs",
+              "DocumentMoniker": "C:\\Users\\sulta\\source\\repos\\vetAPP\\Controllers\\TestControllers.cs",
+              "RelativeDocumentMoniker": "Controllers\\TestControllers.cs",
+              "ToolTip": "C:\\Users\\sulta\\source\\repos\\vetAPP\\Controllers\\TestControllers.cs",
+              "RelativeToolTip": "Controllers\\TestControllers.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T09:10:46.799Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AnimalsController.cs",
+              "DocumentMoniker": "C:\\Users\\sulta\\source\\repos\\vetAPP\\Controllers\\AnimalsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AnimalsController.cs",
+              "ToolTip": "C:\\Users\\sulta\\source\\repos\\vetAPP\\Controllers\\AnimalsController.cs",
+              "RelativeToolTip": "Controllers\\AnimalsController.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAIwCwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T15:45:38.876Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "VetDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\sulta\\source\\repos\\vetAPP\\Data\\VetDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\VetDbContext.cs",
+              "ToolTip": "C:\\Users\\sulta\\source\\repos\\vetAPP\\Data\\VetDbContext.cs",
+              "RelativeToolTip": "Data\\VetDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T10:43:02.268Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "vetAPP.csproj",
+              "DocumentMoniker": "C:\\Users\\sulta\\source\\repos\\vetAPP\\vetAPP.csproj",
+              "RelativeDocumentMoniker": "vetAPP.csproj",
+              "ToolTip": "C:\\Users\\sulta\\source\\repos\\vetAPP\\vetAPP.csproj",
+              "RelativeToolTip": "vetAPP.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-11T10:42:36.126Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\sulta\\source\\repos\\vetAPP\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\sulta\\source\\repos\\vetAPP\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-11T10:38:21.765Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\sulta\\source\\repos\\vetAPP\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\sulta\\source\\repos\\vetAPP\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAwAMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-12T08:43:30.434Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{004be353-6879-467c-9d1e-9ac23cdf6d49}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

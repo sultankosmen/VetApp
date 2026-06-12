@@ -1,0 +1,19 @@
+# .NET (Backend) Gereksizleri
+**/bin/
+**/obj/
+**/.vs/
+**/*.user
+**/*.suo
+
+# Flutter (Frontend) Gereksizleri
+**/.dart_tool/
+**/.packages
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/build/
+
+# IDE & Sistem Gereksizleri
+**/.vscode/
+**/.idea/
+.DS_Store
+Thumbs.db
